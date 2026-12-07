@@ -148,6 +148,19 @@ p {
     flex-shrink: 0;
 }
 
+.home-page-counter {
+    align-self: flex-end;
+    margin: 0 0 0 auto;
+    width: min(231.66px, 44.55%);
+}
+
+.home-page-counter img {
+    display: block;
+    width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+}
+
 .latest-blog-window {
     width: 100%;
     background-color: #FFF;
