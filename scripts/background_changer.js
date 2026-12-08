@@ -1,7 +1,7 @@
 (() => {
     const backgrounds = [
-        '/media/background-hills-day.gif',
-        '/media/background-hills-night.gif'
+        '/media/background-hills-day.webp',
+        '/media/background-hills-night.webp'
     ];
 
     let currentBackgroundIndex = 0;

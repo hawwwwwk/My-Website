@@ -25,9 +25,9 @@ document.addEventListener("DOMContentLoaded", function() {
             const contactText = contactButton.querySelector(".menu-full");
             const contactIcon = contactButton.querySelector(".menu-icon");
             const contactOriginalText = contactText.textContent;
-            const contactOriginalIconSrc = "media/contact_icon.png";
+            const contactOriginalIconSrc = "media/contact_icon.webp";
             contactText.textContent = "Email copied!";
-            contactIcon.src = "media/contact_icon_copied.png";
+            contactIcon.src = "media/contact_icon_copied.webp";
             
             setTimeout(function() {
                 contactText.textContent = contactOriginalText;
