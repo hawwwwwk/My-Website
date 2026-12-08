@@ -1,6 +1,6 @@
 html {
     background-color: #111;
-    background-image: url('/media/background-hills-day.gif');
+    background-image: url('/media/background-hills-day.webp');
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -965,12 +965,12 @@ textarea {
 }
 
 #contact-menu {
-    background-image: url("media/contact_icon.png");
+    background-image: url("media/contact_icon.webp");
     background-size: cover;
 }
 
 #contact-menu:hover {
-    background-image: url("media/contact_icon_hover.png");
+    background-image: url("media/contact_icon_hover.webp");
 }
 
 #navbar {
