@@ -10,3 +10,4 @@ apache-config/
 .kilo
 AGENTS.md
 node_modules/
+.gitignore
